@@ -38,3 +38,5 @@
 헤더에 **"Authorization":"Bearer 토큰어쩌고"** access 토큰을 같이 보낸다.
 
 만약 토큰이 없으면 **400(Bad Request)**, 토큰이 만료됐으면 **401(Unauthorized)**
+
+**토큰 테스트용**: GET /test
